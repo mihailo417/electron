@@ -76,6 +76,3 @@ Code documentation for this template, created with [JSDoc](https://github.com/js
 ## 🦟 Bugs
 Bugs reported on the project's [issues page](https://github.com/iPzard/electron-react-python-template/issues) will be exterminated as quickly as possible, be sure to include steps to reproduce so they can be spotted easily.
 <br><br>
-
-## 🏷️ License
-MIT © [iPzard](https://github.com/iPzard/electron-react-python-template/blob/master/LICENSE)
